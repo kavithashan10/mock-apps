@@ -1,0 +1,4 @@
+.excerpt-ta{display:none;font-family:var(--tamil);line-height:1.85!important}
+.tamil-mode .excerpt-en,.tamil-mode .english-title{display:none}
+.tamil-mode .excerpt-ta{display:block}
+.tamil-mode .card-tamil{font-size:1.15em}

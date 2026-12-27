@@ -1,0 +1,116 @@
+@font-face{font-family:'Vijaya';src:url('Vijaya.ttf') format('truetype');font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:'Vijaya';src:url('Vijaya-Bold.ttf') format('truetype');font-style:normal;font-weight:700;font-display:swap}
+:root{--sans:'Lucida Fax','Book Antiqua',Georgia,serif;--display:'Lucida Fax','Book Antiqua',Georgia,serif;--mono:'Lucida Fax','Book Antiqua',Georgia,serif;--tamil:'Vijaya','Noto Sans Tamil',sans-serif}
+body{font-family:var(--sans)}
+.hero h1{letter-spacing:-.035em;line-height:1.02}
+.section-heading h2,.story-title,.manifesto blockquote{letter-spacing:-.02em}
+.akam-copy h2{letter-spacing:-.03em}
+.tab-button,.language-toggle{font-family:var(--sans)}
+.story-title [lang=ta],.tab-button .tamil-tab,.brand strong,.big-tamil,.floating-word,.scene-word span,.scene-label span,.intro-tamil{font-family:var(--tamil)}
+
+/* Balanced, readable type scale across the full page */
+body{font-size:16px;line-height:1.5}
+.nav-link{font-size:14px}
+.language-toggle{font-size:13px}
+.hero .eyebrow{font-size:12px}
+.hero h1{font-size:clamp(56px,6.2vw,92px);line-height:1.04;letter-spacing:-.03em}
+.hero-lede{font-size:18px;line-height:1.65}
+.button-primary,.explore-link{font-size:15px}
+.text-link{font-size:14px}
+.hero-note{font-size:13px}
+.art-caption{font-size:10px}
+.hero-bottom{font-size:10px}
+.welcome-strip{font-size:14px;line-height:1.5}
+.section-heading .eyebrow{font-size:11px}
+.section-heading h2{font-size:clamp(40px,4.6vw,58px);line-height:1.05;letter-spacing:-.025em}
+.section-heading p{font-size:16px}
+.search-wrap{min-height:48px}
+.search-wrap input{font-size:15px}
+.search-wrap kbd{font-size:11px}
+.tab-button{font-size:14px}
+.tab-button .tamil-tab{font-size:13px}
+.story-meta{font-size:11px}
+.story-meta .tag{font-size:11px}
+.story-title{font-size:21px;line-height:1.35}
+.story-title .english-title{font-size:19px;line-height:1.35}
+.story-excerpt{font-size:15px;line-height:1.65}
+.story-footer{font-size:12px;line-height:1.45}
+.akam-kicker{font-size:11px}
+.akam-copy h2{font-size:clamp(62px,6vw,82px);line-height:1.02}
+.akam-lede{font-size:18px;line-height:1.7}
+.akam-note{font-size:13px;line-height:1.6}
+.landscape-chip{font-size:15px}
+.landscape-chip small{font-size:12px}
+.scene-label span{font-size:22px}
+.scene-label b{font-size:10px}
+.scene-word span{font-size:24px}
+.scene-word small{font-size:13px}
+.scene-caption{font-size:12px}
+.scene-caption span+span{font-size:10px}
+.word-label{font-size:14px}
+.word-label span{font-size:11px}
+.big-tamil{font-size:36px}
+.word-pronunciation{font-size:12px}
+.word-definition strong{font-size:16px}
+.word-definition p{font-size:14px;line-height:1.65}
+.sound-button{font-size:13px}
+.word-seal{font-size:9px}
+.manifesto blockquote{font-size:clamp(28px,3.4vw,44px);line-height:1.2}
+.manifesto-source{font-size:13px}
+.site-footer>p{font-size:13px}
+.footer-end{font-size:10px}
+.intro-name{font-size:15px}
+.enter-button{font-size:15px}
+.skip-intro{font-size:13px}
+.toast{font-size:13px}
+
+@media(max-width:780px){
+  .hero h1{font-size:clamp(48px,7.4vw,64px)}
+  .hero-lede{font-size:16px}
+  .hero-note{font-size:12px}
+  .section-heading h2{font-size:clamp(38px,6vw,48px)}
+  .feature-grid{gap:14px}
+  .story-content{padding:15px}
+  .story-title{font-size:19px}
+  .story-title .english-title{font-size:17px}
+  .story-excerpt{font-size:14px}
+  .word-of-day{gap:15px}
+}
+@media(max-width:540px){
+  body{font-size:15px}
+  .hero h1{font-size:clamp(43px,10.8vw,54px);line-height:1.02}
+  .hero-lede{font-size:16px;line-height:1.65}
+  .hero .eyebrow{font-size:11px}
+  .button-primary,.text-link{font-size:13px}
+  .hero-note{font-size:12px}
+  .art-caption{font-size:9px}
+  .welcome-strip{font-size:13px}
+  .welcome-strip>a{font-size:12px}
+  .section-heading h2{font-size:38px}
+  .section-heading p{font-size:15px}
+  .tab-button{font-size:13px;padding:11px 14px}
+  .tab-button .tamil-tab{font-size:12px}
+  .story-content{padding:13px}
+  .story-meta,.story-meta .tag{font-size:10px}
+  .story-title{font-size:18px}
+  .story-title .english-title{font-size:16px}
+  .story-excerpt{font-size:14px;line-height:1.55}
+  .story-footer{font-size:11px}
+  .akam-copy h2{font-size:56px}
+  .akam-lede{font-size:16px}
+  .akam-note{font-size:12px}
+  .landscape-chip{font-size:14px}
+  .landscape-chip small{font-size:11px}
+  .scene-label span{font-size:19px}
+  .scene-label b,.scene-caption span+span{font-size:9px}
+  .scene-word span{font-size:21px}
+  .scene-word small{font-size:11px}
+  .scene-caption{font-size:11px}
+  .word-label{font-size:12px}
+  .big-tamil{font-size:30px}
+  .word-definition strong{font-size:15px}
+  .word-definition p{font-size:13px}
+  .manifesto blockquote{font-size:27px}
+  .manifesto-source{font-size:12px;line-height:1.5}
+  .footer-end{font-size:9px}
+}

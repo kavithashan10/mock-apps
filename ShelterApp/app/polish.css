@@ -1,0 +1,41 @@
+/* Polish layer — loaded after style.css */
+
+/* texts already contain arrows: don't add a second one */
+.bar a::before{content:none}
+.choice .go::after{content:none}
+.choice .go{transition:letter-spacing .2s var(--ease)}
+.choice:hover .go{letter-spacing:.02em}
+
+/* illustration letterboxing blends in */
+.illo{background:var(--sky-t)}
+
+/* 40 offline tools (details.card) */
+details.card{padding:0;gap:0;transition:box-shadow .25s var(--ease),border-color .25s}
+details.card>summary{list-style:none;cursor:pointer;padding:16px 20px;font:600 1.05rem var(--display);color:var(--head);display:flex;align-items:center;gap:12px;border-radius:var(--r-m)}
+details.card>summary::-webkit-details-marker{display:none}
+details.card>summary::after{content:"";margin-left:auto;width:10px;height:10px;border-right:2.5px solid var(--muted);border-bottom:2.5px solid var(--muted);transform:rotate(45deg) translateY(-3px);transition:transform .3s var(--ease)}
+details.card[open]>summary::after{transform:rotate(-135deg) translateY(-3px)}
+details.card>summary:hover{background:var(--tint)}
+details.card[open]{border-color:color-mix(in srgb,var(--green) 45%,var(--line));box-shadow:var(--shadow-m)}
+details.card[open]>*:not(summary){margin:0 20px}
+details.card[open]>*:last-child{margin-bottom:20px}
+details.card[open]>summary{border-bottom:1px solid var(--line);border-radius:var(--r-m) var(--r-m) 0 0;margin-bottom:14px}
+details.card>*:not(summary)+*:not(summary){margin-top:10px}
+
+/* "Why shelter matters" (from the Leadathon deck) */
+.why{display:grid;grid-template-columns:1.1fr 1fr;gap:18px 28px;background:var(--surface);border:1px solid var(--line);border-radius:28px;padding:clamp(20px,3.5vw,34px);box-shadow:var(--shadow-s)}
+.why .whyhead{display:flex;flex-direction:column;gap:8px}
+.why .eyebrow{color:var(--coral)}
+.why h3{font-size:clamp(1.5rem,2.6vw,2rem)}
+.whystats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;align-self:center}
+.whystats>div{background:var(--sun-t);border-radius:var(--r-s);padding:14px;display:flex;flex-direction:column}
+.whystats>div:nth-child(2){background:var(--sky-t)}.whystats>div:nth-child(3){background:var(--coral-t)}
+.whystats .q{font:700 2.1rem/1 var(--display);color:var(--head)}
+.whystats b{font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}
+.whystats small{font-size:.82rem;color:var(--ink);margin-top:6px;line-height:1.35}
+.whysteps{grid-column:1 / -1;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;counter-reset:w}
+.whysteps li{counter-increment:w;position:relative;padding:16px 16px 16px 58px;border-radius:var(--r-s);background:var(--bg);display:flex;flex-direction:column;gap:2px}
+.whysteps li::before{content:counter(w,decimal-leading-zero);position:absolute;left:16px;top:16px;font:700 1.2rem var(--display);color:var(--green)}
+.whysteps span{color:var(--muted);font-size:.9rem}
+.why .src{grid-column:1 / -1;font-size:.78rem;color:var(--muted)}
+@media (max-width:760px){.why{grid-template-columns:1fr}.whystats,.whysteps{grid-template-columns:1fr}}

@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#ea2804" />
+  <meta name="description" content="Discover Tamil language, literature, history and living culture—in Tamil and English." />
+  <title>Agam — Take Tamil to the World</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="language.css" />
+  <link rel="stylesheet" href="reference.css" />
+  <link rel="stylesheet" href="typography.css" />
+  <link rel="stylesheet" href="experience.css" />
+  <link rel="stylesheet" href="gallery.css" />
+</head>
+<body>
+  <div class="intro" id="intro" aria-label="Agam welcome">
+    <div class="intro-stage">
+      <div class="intro-aura" aria-hidden="true"></div>
+      <svg class="intro-ornament" viewBox="0 0 920 620" aria-hidden="true">
+        <ellipse class="ornament-ring ring-one" cx="460" cy="310" rx="418" ry="240" />
+        <ellipse class="ornament-ring ring-two" cx="460" cy="310" rx="380" ry="208" />
+        <path class="ornament-path" d="M84 310c48-120 120-177 218-177 74 0 110 41 158 41s84-41 158-41c98 0 170 57 218 177-48 120-120 177-218 177-74 0-110-41-158-41s-84 41-158 41C204 487 132 430 84 310Z" />
+        <path class="ornament-path ornament-path-inner" d="M126 310c55-82 104-119 163-119 64 0 112 45 171 45s107-45 171-45c59 0 108 37 163 119-55 82-104 119-163 119-64 0-112-45-171-45s-107 45-171 45c-59 0-108-37-163-119Z" />
+        <g class="intro-stars"><path d="M460 28v18m-9-9h18M73 310v14m-7-7h14m760-7v14m-7-7h14M460 574v18m-9-9h18"/><circle cx="163" cy="145" r="3"/><circle cx="757" cy="145" r="3"/><circle cx="163" cy="475" r="3"/><circle cx="757" cy="475" r="3"/></g>
+      </svg>
+      <span class="intro-script script-one" aria-hidden="true" lang="ta">அகம்</span>
+      <span class="intro-script script-two" aria-hidden="true" lang="ta">தமிழ்</span>
+      <span class="intro-script script-three" aria-hidden="true" lang="ta">அ</span>
+      <div class="intro-logo-wrap"><img class="intro-logo" src="assets/agam-logo.png" alt="அகம் · AGAM" /></div>
+      <span class="intro-orbit-dot dot-one" aria-hidden="true"></span><span class="intro-orbit-dot dot-two" aria-hidden="true"></span>
+    </div>
+    <p class="intro-name" data-i18n="introName">A living story, opening outward.</p>
+    <button class="enter-button" id="enterButton"><span data-i18n="enterWorld">Enter the world</span> <span>↗</span></button>
+    <button class="skip-intro" id="skipIntro" data-i18n="skipIntro">Skip introduction</button>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Agam home"><img class="brand-image" src="assets/agam-logo.png" alt="அகம் · AGAM" /></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="nav-link" href="#discover" data-tab="learn"><span data-i18n="learnTamil">Learn Tamil</span></a>
+      <a class="nav-link" href="#discover" data-tab="ilakkiyam"><span data-i18n="ilakkiyam">Ilakkiyam</span> <span lang="ta">இலக்கியம்</span></a>
+      <a class="nav-link" href="#discover" data-tab="kalaigal"><span data-i18n="kalaigal">Kalaigal</span> <span lang="ta">கலைகள்</span></a>
+      <a class="nav-link" href="#discover" data-tab="panpaadu"><span data-i18n="panpaadu">Panpaadu</span> <span lang="ta">பண்பாடு</span></a>
+    </nav>
+    <div class="header-actions"><label class="locale-label" for="interfaceLanguage" data-i18n="languageLabel">Language</label><select class="locale-select" id="interfaceLanguage" aria-label="Choose interface language"><option value="en">English</option><option value="ta">தமிழ்</option><option value="hi">हिन्दी</option><option value="es">Español</option><option value="ar">العربية</option><option value="fr">Français</option><option value="zh">中文（简体）</option><option value="pt">Português</option><option value="bn">বাংলা</option><option value="ja">日本語</option><option value="de">Deutsch</option><option value="ru">Русский</option><option value="sw">Kiswahili</option><option value="ko">한국어</option><option value="it">Italiano</option></select><button class="language-toggle" id="languageToggle" aria-label="Switch Tamil and English story display">தமிழ் <span>/</span> EN</button><a href="#discover" class="explore-link"><span data-i18n="startExploring">Start exploring</span> <span>↗</span></a><button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button></div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> <span data-i18n="heroEyebrow">A doorway to Tamil culture</span></div>
+        <h1 id="heroTitle" data-i18n-html="heroTitle">A world of stories.<br><em>One language</em> to begin.</h1>
+        <p class="hero-lede" data-i18n="heroLede">Meet Tamil on its own terms. Learn a first word, wander through centuries, and find the stories that still travel across the world.</p>
+        <div class="hero-actions"><a class="button-primary" href="#discover"><span data-i18n="beginJourney">Begin your journey</span> <span>↗</span></a><a class="text-link" href="#discover" data-tab="learn"><span data-i18n="firstWord">Learn your first word</span> <span>↓</span></a></div>
+        <div class="hero-note"><span class="avatar-stack"><i>அ</i><i>வ</i><i>க</i></span><span>Made for curious minds,<br><b>wherever you begin.</b></span></div>
+      </div>
+      <div class="hero-art" aria-label="Illustration of a Tamil temple rising above the ocean at sunrise">
+        <div class="art-sky"></div><div class="art-sun"></div><div class="art-stars">✳ &nbsp; · &nbsp; ✳</div>
+        <svg class="temple-art" viewBox="0 0 560 500" role="img" aria-hidden="true">
+          <path d="M0 359 Q100 321 200 356 T400 347 T560 354 V500 H0Z" fill="#14717a" opacity=".42"/><path d="M0 402 Q100 376 200 400 T400 390 T560 397" fill="none" stroke="#d4bd66" stroke-width="2" opacity=".7"/><path d="M0 432 Q100 406 200 430 T400 420 T560 427" fill="none" stroke="#9fd0c0" stroke-width="2" opacity=".55"/>
+          <path d="M83 361h394l-22-24H105Z" fill="#d2ad49"/><path d="M104 337h352v-13H104Z" fill="#286c6e"/><path d="M154 324h254v-15H154Z" fill="#d2ad49"/>
+          <path d="M169 309h224l-15-20H184Z" fill="#e0c66e"/><path d="M190 289h181v-13H190Z" fill="#337a75"/><path d="M208 276h145l-10-17h-125Z" fill="#d8bd61"/><path d="M225 259h111v-14H225Z" fill="#337a75"/><path d="M241 245l40-147 40 147Z" fill="#d7b653"/><path d="M253 228h57M258 205h47M263 181h36M269 155h25M274 128h15" fill="none" stroke="#f1df9e" stroke-width="5" stroke-linecap="round"/>
+          <path d="M276 98q5-20 5-31 8 13 8 31Z" fill="#e5c55e"/><path d="M87 362v-71h29v71m16 0v-87h32v87m249 0v-87h32v87m16 0v-71h29v71" fill="#2b6e6d"/><path d="M91 291l10-18 10 18m25-16 16-18 16 18m247 0 16-18 16 18m9 16 10-18 10 18" fill="#d4b353"/><path d="M195 362v-43q0-23 24-23t24 23v43m75 0v-43q0-23 24-23t24 23v43" fill="#103f49" stroke="#e8d486" stroke-width="4"/><path d="M260 362v-39q0-21 20-21t20 21v39" fill="#103f49" stroke="#e8d486" stroke-width="4"/><path d="M110 365q65 8 128 0t132 0 103 0" fill="none" stroke="#efdaa0" stroke-width="4"/>
+          <path d="M35 361Q47 318 39 273m0 38q-24-12-27-32 22 2 28 25m1-7q15-20 31-19-4 20-30 27M502 362q-7-45 0-91m0 31q21-16 24-35-22 6-25 28m1 0q-16-17-32-13 8 20 32 21" fill="none" stroke="#d9c565" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+        <div class="art-caption"><span>மதுரை · MADURAI</span><span>Stories carried through time</span></div>
+        <div class="floating-word" lang="ta">அகம் <small>the inner world</small></div>
+      </div>
+      <div class="hero-bottom"><span>OLD AS TIME, ALIVE AS TODAY</span><span class="bottom-rule"></span><span>தமிழ் &nbsp; / &nbsp; ENGLISH</span></div>
+    </section>
+
+    <section class="welcome-strip"><p><span class="strip-symbol">✳</span> <span data-i18n="welcome">No Tamil needed to begin. Every story opens in English, with the Tamil words alongside.</span></p><a href="#discover" data-tab="learn" data-i18n="startWithWord">Start with a word ↗</a></section>
+
+    <section class="akam-world" id="akam" aria-labelledby="akamTitle">
+      <div class="akam-copy">
+        <div class="akam-kicker"><span></span> AN INNER WORLD, FIVE LANDSCAPES</div>
+        <h2 id="akamTitle"><span lang="ta">அகம்</span><br><em>Agam</em></h2>
+        <p class="akam-lede">In ancient Tamil love poetry, a feeling could be a place. Mountains meant a secret meeting. The seashore, a long wait.</p>
+        <p class="akam-note" id="akamNote">Choose a landscape. See how a place becomes a poem.</p>
+        <div class="landscape-picker" role="group" aria-label="Choose a Sangam landscape">
+          <button class="landscape-chip active" data-landscape="kurinji">குறிஞ்சி <small>mountains</small></button>
+          <button class="landscape-chip" data-landscape="mullai">முல்லை <small>forest</small></button>
+          <button class="landscape-chip" data-landscape="marutham">மருதம் <small>farmland</small></button>
+          <button class="landscape-chip" data-landscape="neithal">நெய்தல் <small>shore</small></button>
+          <button class="landscape-chip" data-landscape="paalai">பாலை <small>drylands</small></button>
+        </div>
+        <a class="akam-link" href="#discover" data-tab="literature">Explore Sangam poems <span>↗</span></a>
+      </div>
+      <div class="akam-scene scene-kurinji" id="akamScene" aria-label="Illustrated mountain landscape for Sangam poetry">
+        <div class="scene-sun"></div><div class="scene-moon"></div>
+        <svg class="akam-landscape" viewBox="0 0 760 520" aria-hidden="true">
+          <defs><linearGradient id="sceneSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ed7a47"/><stop offset=".55" stop-color="#efaa72"/><stop offset="1" stop-color="#e8c98b"/></linearGradient><linearGradient id="sceneGround" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#335d50"/><stop offset="1" stop-color="#142d2d"/></linearGradient></defs>
+          <path d="M0 0h760v520H0Z" fill="url(#sceneSky)"/><path d="M0 284 115 131l65 74 122-158 129 170 79-92 151 160v215H0Z" fill="#a76148"/><path d="m171 201 131-154 71 95-69-24-44 39-42-11Z" fill="#f1d7a8" opacity=".9"/><path d="m375 216 130-91 158 131v130H360Z" fill="#873f39"/><path d="M0 305q139-71 280 4t245-12q136-79 235-8v231H0Z" fill="url(#sceneGround)"/><path d="M0 367q141-58 276 1t237-4q118-45 247 0" fill="none" stroke="#d09c5b" stroke-width="3" opacity=".68"/><path d="M0 406q119-48 255 3t269-2q110-44 236-7" fill="none" stroke="#a8a573" stroke-width="2" opacity=".59"/>
+          <path d="M44 392q22-53 14-102m6 39q-31-18-34-43 28 6 35 30m-2 4q22-29 43-27-9 28-42 34m554 75q-16-58-7-112m0 35q-27-19-27-40 27 6 30 27m0 9q22-30 44-28-11 30-43 34" fill="none" stroke="#d2b674" stroke-width="5" stroke-linecap="round"/>
+          <path d="M290 329q9-26 25-26t25 26m-51 0q10-13 26-13t25 13m51 9q7-22 19-22t18 22m-38 0q8-11 20-11t18 11" fill="none" stroke="#e9ca80" stroke-width="3"/><circle cx="548" cy="89" r="34" fill="#f6d987" opacity=".93"/>
+        </svg>
+        <div class="scene-label scene-label-top"><span lang="ta" id="sceneTamil">குறிஞ்சி</span><b id="sceneEnglish">KURINJI · MOUNTAIN COUNTRY</b></div>
+        <div class="scene-word" id="sceneFeeling"><span lang="ta">கூடல்</span><small>secret meeting</small></div>
+        <div class="scene-caption"><span>A poem is a place you can enter.</span><span>SANGAM POETRY · AGAM</span></div>
+      </div>
+    </section>
+
+    <section class="discovery" id="discover">
+      <div class="section-heading"><div><div class="eyebrow"><span class="eyebrow-dot"></span><span id="pathEyebrow" data-i18n="pathEyebrow">FOUR PATHS INTO TAMIL CULTURE</span></div><h2 id="discoveryTitle" data-i18n="discoveryTitle">Find your way in.</h2><p id="discoveryDescription" data-i18n="discoveryDescription">Choose a world to explore. Each path opens into stories, places, and ideas.</p></div><div class="search-wrap"><span class="search-icon">⌕</span><input id="searchInput" type="search" placeholder="Search stories, words, places…" aria-label="Search Tamil stories, words, and places"><kbd>/</kbd></div></div>
+      <div class="tab-row" role="tablist" aria-label="Explore Tamil culture">
+        <button class="tab-button selected" role="tab" aria-selected="true" data-tab="overview"><span data-i18n="allPaths">All paths</span> <span>✳</span></button>
+        <button class="tab-button" role="tab" aria-selected="false" data-tab="learn"><span data-i18n="learnTamil">Learn Tamil</span> <span class="tamil-tab" lang="ta">மொழி</span></button><button class="tab-button" role="tab" aria-selected="false" data-tab="ilakkiyam"><span data-i18n="ilakkiyam">Ilakkiyam</span> <span class="tamil-tab" lang="ta">இலக்கியம்</span></button><button class="tab-button" role="tab" aria-selected="false" data-tab="kalaigal"><span data-i18n="kalaigal">Kalaigal</span> <span class="tamil-tab" lang="ta">கலைகள்</span></button><button class="tab-button" role="tab" aria-selected="false" data-tab="panpaadu"><span data-i18n="panpaadu">Panpaadu</span> <span class="tamil-tab" lang="ta">பண்பாடு</span></button>
+      </div>
+      <div class="sub-category-row" id="subCategoryRow" role="group" aria-label="Filter within selected path" hidden></div>
+      <div class="feature-grid" id="featureGrid"></div>
+      <div class="no-results" id="noResults" hidden><h3 data-i18n="noStories">No stories found yet.</h3><p data-i18n="trySearch">Try “poetry”, “language”, or “Chennai”.</p></div>
+      <div class="library-link" id="libraryLink"><span data-i18n="curiosity">Curiosity can take you a long way.</span><button id="showMore" data-i18n="showMore">Show more stories <span>＋</span></button></div>
+    </section>
+
+    <section class="word-of-day" id="wordOfDay"><div class="word-ornament" aria-hidden="true">அ</div><div class="word-label">A small word, a wide world <span>WORD 01</span></div><div class="word-main"><span class="big-tamil" lang="ta">வணக்கம்</span><span class="word-pronunciation">vaṇakkam &nbsp;·&nbsp; va-na-kkam</span></div><div class="word-definition"><strong>Hello. Welcome.</strong><p>In Tamil, a greeting can be a gesture of respect. A lovely way to say, “I see you.”</p><button id="sayWord" class="sound-button" aria-label="Hear vanakkam spoken">◖)) &nbsp; Hear it</button></div><div class="word-seal">LISTEN<br>·<br>REPEAT</div></section>
+
+    <section class="quick-quiz" id="quickQuiz" aria-labelledby="quizTitle">
+      <div class="quiz-intro"><div class="eyebrow"><span class="eyebrow-dot"></span> A LITTLE PRACTICE · சிறு பயிற்சி</div><h2 id="quizTitle">Try a Tamil<br><em>quick challenge.</em></h2><p>Five friendly questions to revisit words, sounds, poems, and places you’ve discovered.</p></div>
+      <div class="quiz-card"><div class="quiz-topline"><span id="quizCounter">QUESTION 1 OF 5</span><span class="quiz-score" id="quizScore">0 points</span></div><h3 id="quizQuestion"></h3><div class="quiz-options" id="quizOptions" role="group" aria-labelledby="quizQuestion"></div><p class="quiz-feedback" id="quizFeedback" aria-live="polite"></p><button class="quiz-next" id="quizNext" type="button" hidden>Next question · அடுத்த கேள்வி <span>↗</span></button></div>
+    </section>
+
+    <section class="manifesto"><span class="manifesto-mark">“</span><blockquote>A language is not just the words we speak.<br><em>It is the world those words open.</em></blockquote><span class="manifesto-source">A living language, shared across generations and oceans.</span></section>
+
+    <section class="source-library" id="sources" aria-labelledby="sourcesTitle">
+      <div class="source-heading"><div class="eyebrow"><span class="eyebrow-dot"></span> <span data-i18n="beyondPage">LEARN BEYOND THIS PAGE</span></div><h2 id="sourcesTitle" data-i18n="sourcesTitle">Sources & further reading</h2><p data-i18n="sourcesLead">Explore lessons and records from Tamil learning institutions, museums, heritage authorities, and public archives.</p></div>
+      <div class="source-grid">
+        <a class="source-card" href="https://www.tamilvu.org/en/courses-degree-a051-a0511-html-a05112en-9406" target="_blank" rel="noopener noreferrer"><span>LANGUAGE</span><strong>Tamil Virtual Academy</strong><small>Alphabet, writing system, and language structure ↗</small></a>
+        <a class="source-card" href="https://www.tamilvu.org/en/Sangam_literature" target="_blank" rel="noopener noreferrer"><span>LITERATURE</span><strong>Sangam literature · Tamil Virtual Academy</strong><small>The Eight Anthologies and Ten Idylls ↗</small></a>
+        <a class="source-card" href="https://www.tamilvu.org/ta/courses-diploma-c031-c0313-html-c0313107-40425" target="_blank" rel="noopener noreferrer"><span>WISDOM</span><strong>Tirukkural · Tamil Virtual Academy</strong><small>Its 133 chapters and 1,330 couplets ↗</small></a>
+        <a class="source-card" href="https://www.tnarch.gov.in/tamil-brahmi-script" target="_blank" rel="noopener noreferrer"><span>HISTORY</span><strong>Tamil Nadu Department of Archaeology</strong><small>Tamil-Brahmi inscriptions and excavation records ↗</small></a>
+        <a class="source-card" href="https://whc.unesco.org/en/list/250" target="_blank" rel="noopener noreferrer"><span>HERITAGE</span><strong>Great Living Chola Temples · UNESCO</strong><small>Architecture, sculpture, paintings, and bronze work ↗</small></a>
+        <a class="source-card" href="https://whc.unesco.org/pg.cfm?cid=31&id_site=249" target="_blank" rel="noopener noreferrer"><span>PLACES</span><strong>Mahabalipuram · UNESCO</strong><small>Pallava rock-cut temples, reliefs, and Shore Temple ↗</small></a>
+        <a class="source-card" href="https://www.nationalmuseumindia.gov.in/en/thanjavur-paintings" target="_blank" rel="noopener noreferrer"><span>ARTS</span><strong>National Museum, New Delhi</strong><small>Thanjavur painting materials and style ↗</small></a>
+        <a class="source-card" href="https://www.ignca.gov.in/divisionss/media-centre/film-video-acquired/" target="_blank" rel="noopener noreferrer"><span>PERFORMANCE</span><strong>Indira Gandhi National Centre for the Arts</strong><small>Nadaswaram and Therukoothu collections ↗</small></a>
+        <a class="source-card" href="https://www.incredibleindia.gov.in/en/tamil-nadu" target="_blank" rel="noopener noreferrer"><span>LIVING CULTURE</span><strong>Incredible India · Tamil Nadu</strong><small>Dance, music, kolam, crafts, and foodways ↗</small></a>
+        <a class="source-card" href="https://www.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/coimbatore/pongal-festival.html" target="_blank" rel="noopener noreferrer"><span>FESTIVALS</span><strong>Pongal · Incredible India</strong><small>A four-day harvest festival in Tamil Nadu ↗</small></a>
+        <a class="source-card" href="https://handicrafts.nic.in/CmsUpload/12222017102212GI%20BOOK%20FINAL%202-5-17_resized.pdf#page=64" target="_blank" rel="noopener noreferrer"><span>CRAFT</span><strong>Kancheepuram Silk · Government of India</strong><small>Interlocked border and body weaving technique ↗</small></a>
+        <a class="source-card" href="https://sso.agc.gov.sg/Act/CONS1963?ProvIds=pr153A-&ViewType=Within" target="_blank" rel="noopener noreferrer"><span>GLOBAL TAMIL</span><strong>Singapore Statutes Online</strong><small>Tamil among Singapore’s four official languages ↗</small></a>
+        <a class="source-card" href="https://www.tamilvu.org/courses/exam/html/home.htm" target="_blank" rel="noopener noreferrer"><span>LEARN TAMIL</span><strong>Tamil Virtual Academy · Pronunciation</strong><small>Practice distinctions between Tamil sounds ↗</small></a>
+        <a class="source-card" href="https://www.tamilvu.org/courses/hg100/hg102/html/hg102pa2.htm" target="_blank" rel="noopener noreferrer"><span>LITERATURE</span><strong>Naladiyar · Tamil Virtual Academy</strong><small>Four-line verses and ethical themes ↗</small></a>
+        <a class="source-card" href="https://www.tamilvu.org/ta/courses-degree-a041-a0411-html-a04114en-7877" target="_blank" rel="noopener noreferrer"><span>EPIC</span><strong>Manimekalai · Tamil Virtual Academy</strong><small>Lesson on Tamil’s classical epics ↗</small></a>
+        <a class="source-card" href="https://www.tnarch.gov.in/Library%20BOOk%20PDF/latest/Ongoing%20Archaeological%20Excavations%20in%20Tamil%20Nadu%20-%20Status%20Report%20%28July%202020%29.pdf#page=16" target="_blank" rel="noopener noreferrer"><span>ARCHAEOLOGY</span><strong>Adichanallur · Tamil Nadu Archaeology</strong><small>Excavation report and recovered objects ↗</small></a>
+        <a class="source-card" href="https://www.tnarch.gov.in/ta/site-museums" target="_blank" rel="noopener noreferrer"><span>PLACES</span><strong>Poompuhar · Tamil Nadu Archaeology</strong><small>Underwater archaeology site museum ↗</small></a>
+        <a class="source-card" href="https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/madurai/kaanadukathan.html" target="_blank" rel="noopener noreferrer"><span>ARCHITECTURE</span><strong>Kanadukathan · Incredible India</strong><small>Explore Chettinad mansions and interiors ↗</small></a>
+        <a class="source-card" href="https://www.ncert.nic.in/pdf/publication/otherpublications/Unity_cultural.pdf#page=161" target="_blank" rel="noopener noreferrer"><span>FOLK ARTS</span><strong>NCERT · Tamil Nadu dance forms</strong><small>Kummi, Karagattam, and other traditions ↗</small></a>
+      </div>
+      <p class="source-note">Short introductions are written for this learning page. Dates and classifications can vary by source; where scholars disagree, the page avoids presenting one debated date as settled fact.</p>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="brand footer-brand" href="#top" aria-label="Agam home"><img class="brand-image" src="assets/agam-logo.png" alt="அகம் · AGAM" /></a><p data-i18n="footerLine">Many ways into one extraordinary culture.</p><div class="footer-end">MADE TO BE SHARED &nbsp; ✳ &nbsp; <span lang="ta">அகம்</span></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <dialog class="story-dialog" id="storyDialog" aria-labelledby="dialogTitle"><div class="dialog-shell"><button class="dialog-close" id="closeStory" type="button" aria-label="Close story">×</button><div class="dialog-art" id="dialogArt"></div><div class="dialog-copy"><div class="dialog-kicker" id="dialogKicker"></div><h2 id="dialogTitle"><span id="dialogTamil" lang="ta"></span><span class="dialog-title-en" id="dialogEnglish"></span></h2><p class="dialog-intro-en" id="dialogIntroEn"></p><p class="dialog-intro-ta" id="dialogIntroTa" lang="ta"></p><div class="dialog-detail"><h3 data-i18n="detailHeading">Look a little closer</h3><p id="dialogDetailEn"></p><p id="dialogDetailTa" lang="ta"></p></div><div class="dialog-list" id="dialogList" hidden></div><div class="dialog-source-list" id="dialogSources"></div></div></div></dialog>
+  <script src="locales.js"></script>
+  <script src="gallery.js"></script>
+  <script src="script.js"></script>
+  <script>if(!sessionStorage.getItem('agamSeen'))setTimeout(()=>{if(!document.getElementById('intro').classList.contains('dismissed')){document.getElementById('intro').classList.add('dismissed');document.body.classList.add('entered');sessionStorage.setItem('agamSeen','1')}},3600);</script>
+</body>
+</html>
